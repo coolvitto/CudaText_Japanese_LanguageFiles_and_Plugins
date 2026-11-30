@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: cuda_project_man\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-11-24 23:44+0900\n"
+"PO-Revision-Date: 2026-11-30 14:16+0900\n"
 "Last-Translator: coolvitto\n"
 "Language-Team: \n"
 "Language: ja\n"
@@ -969,7 +969,7 @@ msgid "Created empty session: "
 msgstr "空のセッションを作成しました: "
 
 msgid "Opening a folder in the file manager is not implemented for this OS"
-msgstr "このOSでは、ファイルマネージャーでフォルダーを開く機能は実装されていません"
+msgstr "この OS では、ファイルマネージャーでフォルダーを開く機能は実装されていません"
 
 msgid "Cancel the running search\r(or clear the filter when no search is running)"
 msgstr "実行中の検索をキャンセルします\r(検索が実行中でない場合はフィルターをクリアします)"
@@ -1133,9 +1133,6 @@ msgstr "すべて"
 
 msgid "sort: manual order"
 msgstr "並び替え: 手動"
-
-msgid "Checked (none):"
-msgstr "チェック済み (なし):"
 
 msgid "Sort: ★ first, then name"
 msgstr "並び替え: ★ を先頭、次に名前"
@@ -1333,13 +1330,10 @@ msgid "Favorites: added "
 msgstr "お気に入り: 追加しました "
 
 msgid "Favorites: \"Reveal in file manager\" is not implemented for this OS"
-msgstr "お気に入り: このOSでは \"ファイルマネージャーで表示\" は実装されていません"
+msgstr "お気に入り: この OS では \"ファイルマネージャーで表示\" は実装されていません"
 
 msgid "Favorites: imported {} item(s) from cuda_favorites"
 msgstr "お気に入り: cuda_favorites から {} 個の項目をインポートしました"
-
-msgid "Checked"
-msgstr "チェック済み"
 
 msgid "Check all"
 msgstr "すべてチェック"
@@ -1349,9 +1343,6 @@ msgstr "スターを外す"
 
 msgid "Star"
 msgstr "スターを付ける"
-
-msgid "Checked ({}):"
-msgstr "チェック済み ({}):"
 
 msgid "Attach checked to project..."
 msgstr "チェック済みをプロジェクトに関連付け..."
@@ -1574,6 +1565,144 @@ msgstr "セッション保存時"
 msgid "on session switch"
 msgstr "セッション切り替え時"
 
+msgid "Add to ignore folders"
+msgstr "無視するフォルダーに追加"
+
+msgid "Add to ignore files"
+msgstr "無視するファイルに追加"
+
+msgid "folders"
+msgstr "フォルダー"
+
+msgid "files"
+msgstr "ファイル"
+
+msgid "Remove from favorites"
+msgstr "お気に入りから削除"
+
+msgid ""
+"Are you sure you want to remove %d entries from favorites?\n"
+"\n"
+"%s\n"
+"\n"
+"They are only removed from favorites,\n"
+"the files/folders stay on the disk."
+msgstr ""
+"%d 個のエントリをお気に入りから削除してもよろしいですか?\n"
+"\n"
+"%s\n"
+"\n"
+"お気に入りから削除されるだけで、\n"
+"ファイル/フォルダー自体はディスク上に残ります。"
+
+msgid "Remove"
+msgstr "削除"
+
+msgid "Project Manager: the Favorites section is not a path"
+msgstr "プロジェクトマネージャー: お気に入りセクションはパスではありません"
+
+msgid "Project Manager: nothing favorited is selected"
+msgstr "プロジェクトマネージャー: お気に入りに登録されたものが選択されていません"
+
+msgid "Favorites: nothing of this is favorited"
+msgstr "お気に入り: これにはお気に入りに登録されたものがありません"
+
+msgid "Project Manager: no saved project to attach to"
+msgstr "プロジェクトマネージャー: 関連付け先の保存済みプロジェクトがありません"
+
+msgid "Project Manager: the project cannot attach to itself"
+msgstr "プロジェクトマネージャー: プロジェクト自身には関連付けられません"
+
+msgid "Project Manager: nothing to attach is selected"
+msgstr "プロジェクトマネージャー: 関連付けるものが選択されていません"
+
+msgid "Attached to the project: "
+msgstr "プロジェクトに関連付けました: "
+
+msgid "Favorites: everything of this is already attached"
+msgstr "お気に入り: これはすべてすでに関連付けられています"
+
+msgid "Project Manager: no saved project to detach from"
+msgstr "プロジェクトマネージャー: 関連付けを解除する保存済みプロジェクトがありません"
+
+msgid "Project Manager: nothing to detach is selected"
+msgstr "プロジェクトマネージャー: 関連付けを解除するものが選択されていません"
+
+msgid "Favorites: nothing of this is attached to the project"
+msgstr "お気に入り: これにはプロジェクトに関連付けられたものがありません"
+
+msgid "Attach as favorite to this project"
+msgstr "このプロジェクトにお気に入りとして関連付け"
+
+msgid "Detach favorite from this project"
+msgstr "このプロジェクトからお気に入りの関連付けを解除"
+
+msgid "Project Manager: ignore lists migrated to the ; separator"
+msgstr "プロジェクトマネージャー: 無視リストを ; 区切りに移行しました"
+
+msgid "Already in ignore list: "
+msgstr "すでに無視リストにあります: "
+
+msgid "Added to ignore %s: "
+msgstr "無視する %s に追加しました: "
+
+msgid ", {} s"
+msgstr ", {} 秒"
+
+msgid " in {} s"
+msgstr " ({} 秒)"
+
+msgid "Removed from favorites: "
+msgstr "お気に入りから削除しました: "
+
+msgid "Detached from the project: "
+msgstr "プロジェクトとの関連付けを解除しました: "
+
+msgid "Filter: {} match(es) found in {} s"
+msgstr "フィルター: {} 件見つかりました ({} 秒)"
+
+msgid " (new favorites: "
+msgstr " (新しいお気に入り: "
+
+msgid "Batch actions:"
+msgstr "まとめて操作:"
+
+msgid "Sort"
+msgstr "並び替え"
+
+msgid "Batch actions"
+msgstr "まとめて操作"
+
+msgid "Sort: by attachments"
+msgstr "並び替え: 関連付け順"
+
+msgid "Sort: by attached projects"
+msgstr "並び替え: 関連付けたプロジェクト順"
+
+msgid "Batch actions ({}):"
+msgstr "まとめて操作 ({}):"
+
+msgid "Attachments"
+msgstr "関連付けたもの"
+
+msgid "sort: attachments"
+msgstr "並び替え: 関連付け"
+
+msgid "sort: attached projects"
+msgstr "並び替え: 関連付けたプロジェクト"
+
+msgid "Read '.gitignore' of &root folders"
+msgstr "ルートフォルダーの '.gitignore' を読み込む(&L)"
+
+msgid "Add all &opened projects to favorites"
+msgstr "開いているすべてのプロジェクトをお気に入りに追加(&O)"
+
+msgid "Show the attachment columns in the &Favorites window"
+msgstr "お気に入りウィンドウに関連付けの列を表示する(&A)"
+
+msgid "\"Attached projects\" on the Files/Folders tabs, \"Attachments\" on the Projects tab."
+msgstr "\"関連付けたプロジェクト\" (ファイル/フォルダータブ)、\"関連付けたもの\" (プロジェクトタブ)。"
+
 #~ msgid "%d deleted item(s)"
 #~ msgstr "%d 個の削除された項目"
 
@@ -1708,3 +1837,12 @@ msgstr "セッション切り替え時"
 
 #~ msgid "Cannot copy folder: "
 #~ msgstr "フォルダーをコピーできません: "
+
+#~ msgid "Checked (none):"
+#~ msgstr "チェック済み (なし):"
+
+#~ msgid "Checked"
+#~ msgstr "チェック済み"
+
+#~ msgid "Checked ({}):"
+#~ msgstr "チェック済み ({}):"
