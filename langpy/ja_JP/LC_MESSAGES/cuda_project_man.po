@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: cuda_project_man\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-11-30 14:16+0900\n"
+"PO-Revision-Date: 2026-12-13 00:46+0900\n"
 "Last-Translator: coolvitto\n"
 "Language-Team: \n"
 "Language: ja\n"
@@ -27,14 +27,8 @@ msgstr "項目クリック時に「プレビュータブ」を使用(&U)"
 msgid "&Variables (in form Name=Value)"
 msgstr "変数 (名前=値 の形式)(&V)"
 
-msgid "Add file"
-msgstr "ファイルを追加"
-
 msgid "Add file..."
 msgstr "ファイルを追加..."
-
-msgid "Add folder"
-msgstr "フォルダーを追加"
 
 msgid "Add folder..."
 msgstr "フォルダーを追加..."
@@ -240,9 +234,6 @@ msgstr "名前の変更..."
 msgid "Renamed to: "
 msgstr "名前を変更しました: "
 
-msgid "Root nodes"
-msgstr "ルートノード"
-
 msgid "Save project as..."
 msgstr "名前を付けてプロジェクトを保存..."
 
@@ -251,12 +242,6 @@ msgstr "セッションに名前を付けて保存:"
 
 msgid "Saving project: "
 msgstr "プロジェクトを保存中: "
-
-msgid "Selected file"
-msgstr "選択したファイル"
-
-msgid "Selected folder"
-msgstr "選択したフォルダー"
 
 msgid "Session \"%s\" already exists"
 msgstr "セッション \"%s\" はすでに存在します"
@@ -397,9 +382,7 @@ msgid "A project and an external session (e.g. default.cuda-session) can no long
 msgstr "プロジェクトと外部セッション (例: default.cuda-session) を同時に開くことはできなくなりました。"
 
 msgid "This rule fixed real bugs of lost and overwritten sessions. External .cuda-session files are never deleted: \"Import external session...\" embeds one into a project."
-msgstr ""
-"この規則により、セッションが失われたり上書きされたりする実際の不具合が修正されました。外部の .cuda-session ファイルが削除されることはありません。「外部セッションをインポート...」でプロジェクトに埋め込むこ"
-"とができます。"
+msgstr "この規則により、セッションが失われたり上書きされたりする実際の不具合が修正されました。外部の .cuda-session ファイルが削除されることはありません。「外部セッションをインポート...」でプロジェクトに埋め込むことができます。"
 
 msgid "Cannot read the file."
 msgstr "ファイルを読み取れません。"
@@ -799,9 +782,6 @@ msgstr "タイマーによる"
 msgid "Add folders of all opened files"
 msgstr "開いているすべてのファイルのフォルダーを追加"
 
-msgid "Open containing folder"
-msgstr "含まれているフォルダーを開く"
-
 msgid "Favorites"
 msgstr "お気に入り"
 
@@ -816,11 +796,11 @@ msgid ""
 msgstr ""
 "このオペレーティングシステムはファイルのごみ箱への移動をサポートしていません。\n"
 "\n"
-"この%sを削除してもよろしいですか?\n"
+"この %s を削除してもよろしいですか?\n"
 "\n"
 "%s\n"
 "\n"
-"この%sは完全に削除されます。この操作は元に戻せません!"
+"この %s は完全に削除されます。この操作は元に戻せません!"
 
 msgid "file"
 msgstr "ファイル"
@@ -836,12 +816,12 @@ msgid ""
 "It is only removed from the project tree,\n"
 "the %s itself stays on the disk."
 msgstr ""
-"この%sの追跡を停止してもよろしいですか?\n"
+"この %s の追跡を停止してもよろしいですか?\n"
 "\n"
 "%s\n"
 "\n"
 "プロジェクトツリーから削除されるだけで、\n"
-"%s自体はディスク上に残ります。"
+"%s 自体はディスク上に残ります。"
 
 msgid "Stop tracking"
 msgstr "追跡を停止"
@@ -875,14 +855,14 @@ msgid ""
 "\n"
 "You can restore it from the %s."
 msgstr ""
-"この%sを削除してもよろしいですか?\n"
+"この %s を削除してもよろしいですか?\n"
 "\n"
 "%s\n"
 "\n"
-"%sから復元できます。"
+"%s から復元できます。"
 
 msgid "Delete %s"
-msgstr "%sを削除"
+msgstr "%s を削除"
 
 msgid "DELETE PERMANENTLY"
 msgstr "完全に削除"
@@ -913,7 +893,7 @@ msgstr ""
 "\n"
 "%s\n"
 "\n"
-"%sから復元できます。"
+"%s から復元できます。"
 
 msgid ""
 "This operating system does not support moving files to the trash.\n"
@@ -971,14 +951,8 @@ msgstr "空のセッションを作成しました: "
 msgid "Opening a folder in the file manager is not implemented for this OS"
 msgstr "この OS では、ファイルマネージャーでフォルダーを開く機能は実装されていません"
 
-msgid "Cancel the running search\r(or clear the filter when no search is running)"
-msgstr "実行中の検索をキャンセルします\r(検索が実行中でない場合はフィルターをクリアします)"
-
 msgid "Filter the project tree..."
 msgstr "プロジェクトツリーをフィルター..."
-
-msgid "Show only the files/folders whose name matches.\rEsc clears the filter"
-msgstr "名前が一致するファイル/フォルダーのみを表示します。\rEsc キーでフィルターをクリアします"
 
 msgid "Cannot move a folder into itself: "
 msgstr "フォルダーを自分自身の中に移動できません: "
@@ -1195,8 +1169,7 @@ msgid "Open"
 msgstr "開く"
 
 msgid "Open the selected favorite\rEnter and double-click do the same.\rProjects open in Project Manager, files in the editor,\rfolders in the OS file manager"
-msgstr ""
-"選択したお気に入りを開きます\rEnter キーとダブルクリックでも同じ操作ができます。\rプロジェクトはプロジェクトマネージャーで、ファイルはエディターで、\rフォルダーは OS のファイルマネージャーで開きます"
+msgstr "選択したお気に入りを開きます\rEnter キーとダブルクリックでも同じ操作ができます。\rプロジェクトはプロジェクトマネージャーで、ファイルはエディターで、\rフォルダーは OS のファイルマネージャーで開きます"
 
 msgid "Add..."
 msgstr "追加..."
@@ -1208,9 +1181,7 @@ msgid "Add the opened project, the current editor file,\ror the folder of the cu
 msgstr "開いているプロジェクト、現在のエディターのファイル、\rまたは現在のファイルのフォルダーを追加します。メニューから選択できます"
 
 msgid "Run one command on ALL checked favorites:\ropen, star/unstar, copy paths, rename,\rmove up/down as a block, delete.\rCheck rows with the checkbox column\r(click the \"All\" header cell to check all)"
-msgstr ""
-"チェックされたすべてのお気に入りに対して 1 つのコマンドを実行します:\r開く、スターの付与/解除、パスのコピー、名前の変更、\rまとめて上下に移動、削除。\rチェックボックス列で行をチェックします\r(「すべて」"
-"ヘッダーのセルをクリックするとすべてチェックされます)"
+msgstr "チェックされたすべてのお気に入りに対して 1 つのコマンドを実行します:\r開く、スターの付与/解除、パスのコピー、名前の変更、\rまとめて上下に移動、削除。\rチェックボックス列で行をチェックします\r(「すべて」ヘッダーのセルをクリックするとすべてチェックされます)"
 
 msgid "Move up"
 msgstr "上へ移動"
@@ -1232,9 +1203,6 @@ msgstr "閉じる"
 
 msgid "Filter by name or path..."
 msgstr "名前またはパスでフィルター..."
-
-msgid "Quickly filter the favorites list.\rUp/Down cycles the list, Esc closes the window"
-msgstr "お気に入りリストをすばやくフィルターします。\r上下キーでリストを循環し、Esc キーでウィンドウを閉じます"
 
 msgid "Name"
 msgstr "名前"
@@ -1509,8 +1477,7 @@ msgstr ""
 "ごみ箱に移動できません:\n"
 "%s\n"
 "\n"
-"このドライブにはごみ箱がない (ネットワークドライブまたはリムーバブルドライブ) ため、削除すると完全に削除されてしまいます。何も削除されていません。本当に削除したい場合は、ファイルマネージャーでファイルを削"
-"除してください。"
+"このドライブにはごみ箱がない (ネットワークドライブまたはリムーバブルドライブ) ため、削除すると完全に削除されてしまいます。何も削除されていません。本当に削除したい場合は、ファイルマネージャーでファイルを削除してください。"
 
 msgid "Cannot trash the folder root: "
 msgstr "フォルダーのルートをごみ箱に移動できません: "
@@ -1703,6 +1670,109 @@ msgstr "お気に入りウィンドウに関連付けの列を表示する(&A)"
 msgid "\"Attached projects\" on the Files/Folders tabs, \"Attachments\" on the Projects tab."
 msgstr "\"関連付けたプロジェクト\" (ファイル/フォルダータブ)、\"関連付けたもの\" (プロジェクトタブ)。"
 
+msgid "Created empty default session: "
+msgstr "空のデフォルトセッションを作成しました: "
+
+msgid "Close tabs not belonging to project"
+msgstr "プロジェクトに属さないタブを閉じる"
+
+msgid "Close tabs not belonging to project (no prompt)"
+msgstr "プロジェクトに属さないタブを閉じる (プロンプトなし)"
+
+msgid "Cannot create the default session file"
+msgstr "デフォルトのセッションファイルを作成できません"
+
+msgid "Add to project"
+msgstr "プロジェクトに追加"
+
+msgid "More actions"
+msgstr "その他の操作"
+
+msgid "No project is loaded to save. Create or open a project first"
+msgstr "保存するプロジェクトが読み込まれていません。先にプロジェクトを作成するか開いてください"
+
+msgid "No project is loaded to close. Create or open a project first"
+msgstr "閉じるプロジェクトが読み込まれていません。先にプロジェクトを作成するか開いてください"
+
+msgid "No project is loaded to edit. Create or open a project first"
+msgstr "編集するプロジェクトが読み込まれていません。先にプロジェクトを作成するか開いてください"
+
+msgid "Project Manager: cannot create the default session file %s: %s"
+msgstr "プロジェクトマネージャー: デフォルトのセッションファイル %s を作成できません: %s"
+
+msgid "Cancel the running search (Esc does the same)"
+msgstr "実行中の検索をキャンセルします (Esc キーでも同じ操作ができます)"
+
+msgid "Show only the files/folders whose name matches.\rThe arrow button drops down the recent searches;\rEsc stops the running search, second Esc clears it"
+msgstr "名前が一致するファイル/フォルダーのみを表示します。\r矢印ボタンで最近の検索がドロップダウン表示されます。\rEsc キーで実行中の検索を停止し、もう一度押すとクリアします"
+
+msgid "Project Manager: \"%s\" refreshes too slowly, backing off its auto-refresh"
+msgstr "プロジェクトマネージャー: \"%s\" の更新が遅すぎるため、自動更新を抑制します"
+
+msgid "Project Manager: folder watcher active (%d watches%s)"
+msgstr "プロジェクトマネージャー: フォルダー監視が有効です (%d 件の監視%s)"
+
+msgid "Project Manager: folder watcher off (native watching is not available)"
+msgstr "プロジェクトマネージャー: フォルダー監視はオフです (ネイティブ監視は利用できません)"
+
+msgid "Favorites: no attachments yet"
+msgstr "お気に入り: 関連付けたものはまだありません"
+
+msgid "Quickly filter the favorites list.\rThe arrow button drops down the recent searches;\rUp/Down cycles the list, Esc closes the window"
+msgstr "お気に入りリストをすばやくフィルターします。\r矢印ボタンで最近の検索がドロップダウン表示されます。\r上下キーでリストを循環し、Esc キーでウィンドウを閉じます"
+
+msgid "Projects with attachments"
+msgstr "関連付けのあるプロジェクト"
+
+msgid "Auto-refresh of folders"
+msgstr "フォルダーの自動更新"
+
+msgid "Auto"
+msgstr "自動"
+
+msgid "Native only"
+msgstr "ネイティブのみ"
+
+msgid "Poll only"
+msgstr "ポーリングのみ"
+
+msgid "Disabled"
+msgstr "無効"
+
+msgid "Folder &watcher:"
+msgstr "フォルダー監視(&W):"
+
+msgid "- Auto: the best watch available. Instant events from the native API on Windows, and background polling where that API cannot run: on non-Windows systems (the engine runs this whole mode as polling there) and for a folder which the native API rejects (some network shares). The native API is tried again whenever the watch is armed again (the folder folded and unfolded again, an option changed). The engine does not test the share on a timer."
+msgstr ""
+"- 自動: 利用可能な最良の監視方法を使用します。Windows ではネイティブ API による即時イベントを使用し、その API が使えない場合はバックグラウンドのポーリングを使用します。対象は、Windows 以外のシステム (このモードでは、エンジンはすべてポーリングで動作します) と、ネイティブ API が拒否するフォルダー (一部のネットワーク共有) です。ネイティブ API は、監視が再び設定されるたび (フォルダーを折りたたんで再度展開したとき、オプションを変更したとき) に再試行"
+"されます。エンジンは共有を定期的にテストすることはありません。"
+
+msgid "- Native only: instant events, or no watch. On non-Windows the native API does not exist, so nothing is watched. A folder which the native API rejects (some network shares) is not watched either: it keeps the refresh-on-interaction below, and every tree change and app focus tries the native API again."
+msgstr "- ネイティブのみ: 即時イベントを使用し、使用できない場合は監視しません。Windows 以外ではネイティブ API が存在しないため、何も監視されません。ネイティブ API が拒否するフォルダー (一部のネットワーク共有) も監視されず、後述の操作時の更新のみが行われ、ツリーの変更やアプリのフォーカスのたびにネイティブ API が再試行されます。"
+
+msgid "- Poll only: the native API is never tried. A background thread re-checks the expanded folders at the poll interval below and reports real changes. On non-Windows this is also what Auto gives."
+msgstr "- ポーリングのみ: ネイティブ API は一切試行しません。バックグラウンドスレッドが、後述のポーリング間隔で展開中のフォルダーを再確認し、実際の変更を通知します。Windows 以外では、「自動」でも同じ動作になります。"
+
+msgid "- Disabled: no watcher; only the refresh-on-interaction below runs."
+msgstr "- 無効: 監視を行いません。後述の操作時の更新のみが実行されます。"
+
+msgid "Poll &interval, milliseconds:"
+msgstr "ポーリング間隔 (ミリ秒)(&N):"
+
+msgid "Used only where watching runs by polling: the \"Poll only\" mode, non-Windows systems, and folders which fell back from the native API. Native watching ignores the interval."
+msgstr "ポーリングで監視が行われる場合にのみ使用されます: \"ポーリングのみ\" モード、Windows 以外のシステム、およびネイティブ API からフォールバックしたフォルダー。ネイティブ監視ではこの間隔は無視されます。"
+
+msgid "A low interval costs work: every tick lists every expanded folder of the tree - one disk listing per folder, in a background thread, never on the UI. A single watched file costs one quick query instead, no folder listing. A higher interval is fine: the refresh-on-interaction below re-reads a folder the moment you look at it. 0 = the app option \"ui_notif_time\" (a few seconds); values below 50 are raised to 50. Default: 60000 (one minute)."
+msgstr ""
+"間隔を短くすると負荷が増えます: 1 回ごとに、ツリーの展開中のすべてのフォルダーを、フォルダーごとに 1 回ディスクから一覧取得します (バックグラウンドスレッドで実行され、UI には影響しません)。監視対象が単一のファイルの場合は、フォルダーの一覧取得ではなく、1 回の軽いクエリで済みます。間隔を長くしても問題ありません: 後述の操作時の更新が、フォルダーを見た時点で読み直します。0 = アプリのオプション \"ui_notif_time\" (数秒)。50 未満の値は 50 に引き上げら"
+"れます。デフォルト: 60000 (1 分)。"
+
+msgid "Auto-refresh &while the tree is used"
+msgstr "ツリーの使用中に自動更新する(&C)"
+
+msgid "Re-reads a folder from disk exactly when you interact with the tree: on click, on expand, on keyboard navigation, on app focus. One quick scan per action, no cost while the tree is untouched. Independent of the watcher above; skipped for a folder whose native watch already reports every change instantly."
+msgstr "ツリーを操作したタイミングでフォルダーをディスクから再読み込みします: クリック時、展開時、キーボード操作時、アプリのフォーカス時。1 回の操作ごとに 1 回の軽いスキャンのみで、ツリーを操作していない間は負荷がかかりません。上記の監視とは独立しており、ネイティブ監視がすべての変更を即座に通知しているフォルダーでは省略されます。"
+
 #~ msgid "%d deleted item(s)"
 #~ msgstr "%d 個の削除された項目"
 
@@ -1846,3 +1916,30 @@ msgstr "\"関連付けたプロジェクト\" (ファイル/フォルダータ�
 
 #~ msgid "Checked ({}):"
 #~ msgstr "チェック済み ({}):"
+
+#~ msgid "Add file"
+#~ msgstr "ファイルを追加"
+
+#~ msgid "Add folder"
+#~ msgstr "フォルダーを追加"
+
+#~ msgid "Root nodes"
+#~ msgstr "ルートノード"
+
+#~ msgid "Selected file"
+#~ msgstr "選択したファイル"
+
+#~ msgid "Selected folder"
+#~ msgstr "選択したフォルダー"
+
+#~ msgid "Open containing folder"
+#~ msgstr "含まれているフォルダーを開く"
+
+#~ msgid "Cancel the running search\r(or clear the filter when no search is running)"
+#~ msgstr "実行中の検索をキャンセルします\r(検索が実行中でない場合はフィルターをクリアします)"
+
+#~ msgid "Show only the files/folders whose name matches.\rEsc clears the filter"
+#~ msgstr "名前が一致するファイル/フォルダーのみを表示します。\rEsc キーでフィルターをクリアします"
+
+#~ msgid "Quickly filter the favorites list.\rUp/Down cycles the list, Esc closes the window"
+#~ msgstr "お気に入りリストをすばやくフィルターします。\r上下キーでリストを循環し、Esc キーでウィンドウを閉じます"
